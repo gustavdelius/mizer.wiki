@@ -2,6 +2,8 @@ Welcome to the mizer wiki!
 
 # Development Branches
 Here we shall describe any new branches we create, their purpose and their status. 
+* **dw**
+    Corrected a small error in the definition of dw and dw_full, basis of pull request https://github.com/drfinlayscott/mizer/pull/14
 * **vignette** 
     For easily feeding corrections to the vignette back upstream via pull requests
 * **work** 
