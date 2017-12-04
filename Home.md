@@ -44,7 +44,7 @@ git push --set-upstream origin docs
 ```
 Then I do my development work and commit frequently.
 
-## Creating pull request
+## Merging into official mizer
 
 When the feature is complete, documented
 and tested I go to the github web site and create a pull
@@ -52,7 +52,12 @@ request from that branch to the upstream master branch.
 
 Any such pull request  needs a code review from someone with write
 access to sizespectrum/mizer before it can be merged.
-After the merge has taken place, the development branch can be deleted. There is a
+For larger features we will request a code review from someone else in
+the mizer community. Only for small bug fixes will it be sufficient
+for us to do the review between ourselves.
+
+After the merge into the official mizer code has taken place, 
+the development branch can be deleted. There is a
 convenient button on github to delete the branch after merging the pull
 request, but I also need to delete the branch separately in my local
 repository by issuing
@@ -70,8 +75,6 @@ Otherwise it will stay in RStudio's list of remote branches.
 
 ## List of development branches
 Here we shall describe any new branches we create, their purpose and their status. 
-* **dw**
-    Corrected a small error in the definition of dw and dw_full, basis of pull request https://github.com/drfinlayscott/mizer/pull/14
 * **lines**
     Use method of lines.
 * **vignette** 
