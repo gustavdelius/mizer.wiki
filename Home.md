@@ -1,6 +1,69 @@
-Welcome to the mizer wiki!
+We use this wiki to document our development workflow.
 
-# Development Branches
+# Useful resources
+
+Package development is described at http://r-pkgs.had.co.nz/
+
+Mizer uses S4 classes. A good introduction is at http://adv-r.had.co.nz/S4.html
+
+Git tutorials at https://www.atlassian.com/git/tutorials
+
+
+# Working with branches
+
+## Master branch
+
+We keep the master branch in sync with the master branch at
+https://github.com/sizespectrum/mizer. Whenever a pull request
+is merged into that official master branch, we do:
+```
+git fetch upstream
+git checkout master
+git merge upstream/master
+```
+Then we push the merged master branch back to github.
+At https://github.com/gustavdelius/mizer it will now say: "This branch is even with sizespectrum:master".
+
+
+## Development branches
+
+We do all our development work in branches that have been branched off from
+the master branch.
+
+When I start working on a feature I start a new branch with a name
+suggestive of the feature. For example if I have some improvement of the
+documentation to share, I might call the branch *docs* and create it by
+issuing
+```
+git checkout master 
+git checkout -b docs
+```
+Then I push this to github with
+```
+git push --set-upstream origin docs
+```
+Then I do my development work and when the feature is complete, documented
+and tested I go to the github web site and create a pull
+request from that branch to the master branch.
+
+Any such pull request to the master branch needs a code review 
+before it can be merged. 
+After the merge has taken place, the branch can be deleted. There is a
+convenient button on github to delete the branch after merging the pull
+request, but I also need to delete the branch separately in my local
+repository by issuing
+```
+git branch -d docs
+```
+from the shell. In addition I may want to tell my local repository that the
+remote branch has disappeared as well:
+```
+git remote prune origin
+```
+Otherwise it will stay in RStudio's list of remote branches.
+
+
+## List of development branches
 Here we shall describe any new branches we create, their purpose and their status. 
 * **dw**
     Corrected a small error in the definition of dw and dw_full, basis of pull request https://github.com/drfinlayscott/mizer/pull/14
