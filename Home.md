@@ -42,20 +42,25 @@ Then I push this to github with
 ```
 git push --set-upstream origin docs
 ```
-Then I do my development work and when the feature is complete, documented
-and tested I go to the github web site and create a pull
-request from that branch to the master branch.
+Then I do my development work and commit frequently.
 
-Any such pull request to the master branch needs a code review 
-before it can be merged. 
-After the merge has taken place, the branch can be deleted. There is a
+## Creating pull request
+
+When the feature is complete, documented
+and tested I go to the github web site and create a pull
+request from that branch to the upstream master branch.
+
+Any such pull request  needs a code review from someone with write
+access to sizespectrum/mizer before it can be merged.
+After the merge has taken place, the development branch can be deleted. There is a
 convenient button on github to delete the branch after merging the pull
 request, but I also need to delete the branch separately in my local
 repository by issuing
 ```
 git branch -d docs
 ```
-from the shell. In addition I may want to tell my local repository that the
+from the shell, where `docs' is the name of the development branch. 
+In addition I may want to tell my local repository that the
 remote branch has disappeared as well:
 ```
 git remote prune origin
