@@ -8,6 +8,8 @@ Mizer uses S4 classes. A good introduction is at http://adv-r.had.co.nz/S4.html
 
 Git tutorials at https://www.atlassian.com/git/tutorials
 
+Using C++ with Rcpp http://adv-r.had.co.nz/Rcpp.html
+
 
 # Working with branches
 
