@@ -1,0 +1,17 @@
+```
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+vignettes/figure
+vignettes/cache
+tests/testthat/Rplots.pdf
+*.tex
+*.bbl
+*.log
+*.synctex.gz
+*.toc
+.gitignore
+.Rbuildignore
+```
