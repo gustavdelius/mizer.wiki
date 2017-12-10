@@ -26,6 +26,16 @@ git merge upstream/master
 Then we push the merged master branch back to github.
 At https://github.com/gustavdelius/mizer it will now say: "This branch is even with sizespectrum:master".
 
+If you get an error when attempting to fetch from upstream then the upstream repository may not yet have been set for your repository. You can check with 
+```
+git remote -v
+```
+If that does not list an upstream, then do
+```
+git remote add upstream https://github.com/sizespectrum/mizer.git
+```
+and then try the above again.
+
 
 ## Development branches
 
