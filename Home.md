@@ -56,6 +56,8 @@ git push --set-upstream origin docs
 ```
 Then I do my development work and commit frequently.
 
+Note that the current RStudio has a button in the Git panel to do the above automatically.
+
 ## Merging into official mizer
 
 When the feature is complete, documented
