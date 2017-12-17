@@ -6,19 +6,22 @@ the master branch.
 
 When I start working on a feature I start a new branch with a name
 suggestive of the feature. For example if I have some improvement of the
-documentation to share, I might call the branch *docs* and create it by
-issuing
+documentation to share, I might call the branch *docs*.
+
+I have a recent version of RStudio and therefore can create the branch with
+a button in the Git panel
+
+[[images/new_branch_button.png]]
+
+Alternatively the branch can be created from the Git console by issuing
 ```
 git checkout master 
 git checkout -b docs
-```
-Then I push this to github with
-```
 git push --set-upstream origin docs
 ```
-Then I do my development work and commit frequently.
 
-Note that the current RStudio has a button in the Git panel to do the above automatically.
+If the branch is to survive for some time, then it should also be added to
+the [[List-of-development-branches]] on this wiki.
 
 
 ## Merging into master
@@ -31,6 +34,13 @@ The pull request is easy to create using the github web interface via the
 against the upstream master by mistake, because by default github will
 produce something like this:
 
+[[images/pull_request_sizespectrum.png]]
+
+You will want to click on the drop-down box saying "sizespectrum/mizer"
+and change that to "gustavdelius/mizer". This will then also prompt you
+to choose a branch to pull from, giving you finally something like this:
+
+[[images/pull_request_correct.png]]
 
 After the merge into the master branch has taken place, 
 the development branch can be deleted. There is a
@@ -55,6 +65,7 @@ The official mizer is in the upstream repository at https://github.com/sizespect
 From time to time we will want to contribute our new features to the official version.
 We then go to the github web site and create a pull request from our master branch to 
 the upstream master branch.
+[[images/pull_request_sizespectrum.png]]
 
 Any such pull request  needs a code review from someone with write
 access to sizespectrum/mizer before it can be merged.
