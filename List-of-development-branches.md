@@ -8,8 +8,16 @@ Richard's active branches
 * **parest**
 
 Gustav's active branches
-* **release**
-    Ready for CRAN release of mizer 0.4
+* **gustav**
+    Gustav's main development branch
+* **chi** 
+    Implements density dependence in per capita mortality rate
+* **background_death**
+    Implements size- and species-dependent background death
+* **analytic_test**
+    Tests the project method against the analytic solution
+* **fix_docs**
+    Corrections to the documentation
 * **pkgdown**
     Investigating whether we want to use the pkgdown package to produce html documentation. Unfortunately the mizer vignette is written in LaTeX and thus can not be converted to html.
 
