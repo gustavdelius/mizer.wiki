@@ -1,3 +1,8 @@
+## master branch
+The master branch holds all those of our features that we believe will be useful for many mizer users and should at some point become part of an official mizer release.
+
+## clean branch
+The branch called "clean" is in perfect sync with the official mizer at [[https://github.com/sizespectrum/mizer]]. This is useful when we need to make a clean pull request for a bug fix or similar. We would then create a branch off from clean, develop the bug fix in that branch and then create a pull request to sizespectum/mizer.
 
 ## Development branches
 
