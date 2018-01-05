@@ -6,6 +6,9 @@ Richard's active branches
 * **growthfit**
 * **growthfitnomod**
 * **parest**
+* **chi_den_sol**
+    Copied from chi_d. Where I will add prey switching with exact solution as denominator
+
 
 Gustav's active branches
 * **gustav**
