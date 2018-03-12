@@ -24,6 +24,10 @@ git checkout master
 git checkout -b docs
 git push --set-upstream origin docs
 ```
+but it would really be worthwhile to get an up-to-date version of RStudio instead.
+
+The first change you should commit in the new branch is an update to README.md so that it includes
+a new top section that explains what the new branch is for. 
 
 If the branch is to survive for some time, then it should also be added to
 the [[List-of-development-branches]] on this wiki.
@@ -46,6 +50,12 @@ and change that to "gustavdelius/mizer". This will then also prompt you
 to choose a branch to pull from, giving you finally something like this:
 
 [[images/pull_request_correct.png]]
+
+Before merging into master, the NEWS.md file has to be updated with an 
+additional bullet point explaining the change. The README.md file should
+be reverted to agree with that in master (the section explaining the
+purpose of the branch is no longer needed because the information is now
+in NEWS.md.
 
 After the merge into the master branch has taken place, 
 the development branch can be deleted. There is a
