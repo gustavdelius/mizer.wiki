@@ -15,8 +15,6 @@ Gustav's active branches
     Gustav's main development branch
 * **chi** 
     Implements density dependence in per capita mortality rate
-* **fix_docs**
-    Corrections to the documentation
 * **pkgdown**
     Investigating whether we want to use the pkgdown package to produce html documentation. Unfortunately the mizer vignette is written in LaTeX and thus can not be converted to html.
 
