@@ -15,10 +15,6 @@ Gustav's active branches
     Gustav's main development branch
 * **chi** 
     Implements density dependence in per capita mortality rate
-* **background_death**
-    Implements size- and species-dependent background death
-* **analytic_test**
-    Tests the project method against the analytic solution
 * **fix_docs**
     Corrections to the documentation
 * **pkgdown**
