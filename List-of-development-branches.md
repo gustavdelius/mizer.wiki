@@ -11,6 +11,10 @@ Richard's active branches
 
 
 Gustav's active branches
+* **scaling** 
+    Gustav's current development branch for improvements to the scaling model
+* **shiny**
+    For developing shiny apps
 * **gustav**
     Gustav's main development branch
 * **chi** 
