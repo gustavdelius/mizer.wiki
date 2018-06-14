@@ -13,7 +13,12 @@ Work on estimating parameters to match von Bertalanffy growth curves
 Earlier work on estimating parameters to match von Bertalanffy growth curves
 * **chi_den_sol**
     Copied from chi_d. Where I will add prey switching with exact solution as denominator
-
+* **10pm**
+Final touches for preparing the new version of mizer.
+* **adsp**
+Branch used during the development of the add_species code, when preparing the new version of mizer.
+* **newton**
+Code using newton raphson and jacobians to study the steady state of the scale invariant model
 
 Gustav's active branches
 * **scaling** 
