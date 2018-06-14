@@ -2,11 +2,15 @@ Here we shall describe any new branches we create, their purpose and their statu
 
 Richard's active branches
 * **death**
-something
+Early work including the background death and building towards the scale invariant model.
 * **aggregate**
+Developmental code for the scale invariant model, and some write up of the continuous theory
 * **growthfit**
+Work on estimating parameters to match von Bertalanffy growth curves
 * **growthfitnomod**
+Work on estimating parameters to match von Bertalanffy growth curves
 * **parest**
+Earlier work on estimating parameters to match von Bertalanffy growth curves
 * **chi_den_sol**
     Copied from chi_d. Where I will add prey switching with exact solution as denominator
 
