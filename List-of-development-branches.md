@@ -1,4 +1,10 @@
 Here we shall describe any new branches we create, their purpose and their status.
+* **master**
+This is the branch that from time to time is merged upstream, so should only get features that we want to go into the official version.
+* **experimental**
+Is kept up to date with the master branch but contains additional stuff that we experimented with that should not go into the official version but that should be preserved for future reference.
+* **clean**
+An identical copy of upstream master
 
 Richard's active branches
 * **death**
