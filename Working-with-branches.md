@@ -79,14 +79,10 @@ Otherwise it will stay in RStudio's list of remote branches.
 The official mizer is in the upstream repository at https://github.com/sizespectrum/mizer.
 From time to time we will want to contribute our new features to the official version.
 We then go to the github web site and create a pull request from our master branch to 
-the upstream master branch.
+the upstream dev branch. Note that pull requests for new features should be against the dev branch of the
+official mizer, not against the master branch. Only bug fix pull requests should be made against the master branch.
 [[images/pull_request_sizespectrum.png]]
 
-Any such pull request  needs a code review from someone with write
-access to sizespectrum/mizer before it can be merged.
-For larger features we will request a code review from someone else in
-the mizer community. Only for small bug fixes will it be sufficient
-for us to do the review between ourselves.
 
 ## Merging from upstream
 
@@ -96,7 +92,7 @@ For that we do
 ```
 git fetch upstream
 git checkout master
-git merge upstream/master
+git merge upstream/dev
 ```
 Then we push the merged master branch back to github.
 
