@@ -1,10 +1,10 @@
 Here we shall describe any new branches we create, their purpose and their status.
 * **master**
-This is the branch that from time to time is merged upstream, so should only get features that we want to go into the official version.
+This is the branch that from time to time is merged upstream into the dev branch of [sizespectrum/mizer](https://github.com/sizespectrum/mizer), so should only get features that we want to go into the official version.
 * **experimental**
 Is kept up to date with the master branch but contains additional stuff that we experimented with that should not go into the official version but that should be preserved for future reference.
 * **clean**
-An identical copy of upstream master
+An identical copy of upstream master. This is useful when we need to make a clean pull request for a bug fix or similar. We would then create a branch off from clean, develop the bug fix in that branch and then create a pull request to sizespectum/mizer.
 
 Richard's active branches
 * **death**
