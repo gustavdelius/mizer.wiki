@@ -1,8 +1,5 @@
-## master branch
-The master branch holds all those of our features that we believe will be useful for many mizer users and should at some point become part of an official mizer release.
-
-## clean branch
-The branch called "clean" is in perfect sync with the official mizer at [[https://github.com/sizespectrum/mizer]]. This is useful when we need to make a clean pull request for a bug fix or similar. We would then create a branch off from clean, develop the bug fix in that branch and then create a pull request to sizespectum/mizer.
+## Clean master branch
+The branch called "master" is in perfect sync with the official mizer at [[https://github.com/sizespectrum/mizer]]. This is useful when we need to make a clean pull request for a bug fix or similar. We would then create a branch off from master, develop the bug fix in that branch and then create a pull request to sizespectum/mizer.
 
 ## Development branches
 
@@ -33,31 +30,24 @@ If the branch is to survive for some time, then it should also be added to
 the [[List-of-development-branches]] on this wiki.
 
 
-## Merging into master
+## Merging into upstream
 
-Once a feature is developed and tested, we want to merge it into our
-master branch. For this we will always want to use a github pull request,
+Once a feature is developed and tested, we want to merge it into the master
+branch of the upstream repository at [[https://github.com/sizespectrum/mizer]]. 
+For this we will always want to use a github pull request,
 which will then get a code review from the other of us before a merge.
 The pull request is easy to create using the github web interface via the
-"New pull request" button. However we have to be careful to not create it 
-against the upstream master by mistake, because by default github will
-produce something like this:
+"New pull request" button. 
 
 [[images/pull_request_sizespectrum.png]]
 
-You will want to click on the drop-down box saying "sizespectrum/mizer"
-and change that to "gustavdelius/mizer". This will then also prompt you
-to choose a branch to pull from, giving you finally something like this:
-
-[[images/pull_request_correct.png]]
-
-Before merging into master, the NEWS.md file has to be updated with an 
+Before merging into upstream, the NEWS.md file has to be updated with an 
 additional bullet point explaining the change. The README.md file should
 be reverted to agree with that in master (the section explaining the
 purpose of the branch is no longer needed because the information is now
 in NEWS.md.
 
-After the merge into the master branch has taken place, 
+After the merge into the upstream master branch has taken place, 
 the development branch can be deleted. There is a
 convenient button on github to delete the branch after merging the pull
 request, but I also need to delete the branch separately in my local
@@ -73,17 +63,6 @@ git remote prune origin
 ```
 Otherwise it will stay in RStudio's list of remote branches.
 
-
-## Merging into official mizer
-
-The official mizer is in the upstream repository at https://github.com/sizespectrum/mizer.
-From time to time we will want to contribute our new features to the official version.
-We then go to the github web site and create a pull request from our master branch to 
-the upstream dev branch. Note that pull requests for new features should be against the dev branch of the
-official mizer, not against the master branch. Only bug fix pull requests should be made against the master branch.
-[[images/pull_request_sizespectrum.png]]
-
-
 ## Merging from upstream
 
 Occasionally the official mizer might get changed by pull requests from other 
@@ -92,7 +71,7 @@ For that we do
 ```
 git fetch upstream
 git checkout master
-git merge upstream/dev
+git merge upstream/master
 ```
 Then we push the merged master branch back to github.
 
